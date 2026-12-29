@@ -20,6 +20,8 @@ jobs:
           persist-credentials: false
       - name: Arquivos gerados em dia, respostas bem distribuídas, código e exercícios que se resolvem
         run: |
+          # as mesmas versões que o Pyodide do jogo carrega: uma missão usa Bio.Seq
+          python3 -m pip install --quiet --break-system-packages numpy==2.0.2 biopython==1.84
           python3 ferramentas/gerar_conteudo.py --conferir
           python3 ferramentas/gerar_paginas.py --conferir
           python3 ferramentas/conferir_respostas.py
