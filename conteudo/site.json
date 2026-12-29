@@ -1,0 +1,178 @@
+{
+ "slug": "platypus-bio",
+ "nome": "Platypus.bio",
+ "slogan": {
+  "pt": "Leia. Alinhe. Questione.",
+  "en": "Read it. Align it. Question it."
+ },
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Letters",
+   "nome_pt": "Letras",
+   "ato": 1,
+   "missao": {
+    "pt": "Completar a etiqueta rasgada de uma lâmina e escrever a outra fita, no sentido certo.",
+    "en": "Complete the torn label on a slide and write the other strand, in the right direction."
+   },
+   "sabe": {
+    "pt": "Escrever o complemento reverso de uma sequência e dizer por que ele começa pela outra ponta.",
+    "en": "Write the reverse complement of a sequence and say why it starts at the other end."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Message",
+   "nome_pt": "Mensagem",
+   "ato": 1,
+   "missao": {
+    "pt": "Encontrar a proteína escondida num trecho de DNA de ornitorrinco.",
+    "en": "Find the protein hidden in a stretch of platypus DNA."
+   },
+   "sabe": {
+    "pt": "Escolher o quadro de leitura, usar a tabela genética certa e dizer onde esse modelo é simples demais.",
+    "en": "Choose the reading frame, use the right genetic code table and say where this model is too simple."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Slip",
+   "nome_pt": "Deslize",
+   "ato": 1,
+   "missao": {
+    "pt": "Comparar três mudanças de uma letra só e prever o que cada uma faz com a proteína.",
+    "en": "Compare three single-letter changes and predict what each one does to the protein."
+   },
+   "sabe": {
+    "pt": "Separar mudança silenciosa, de troca, de parada e de quadro, sem chamar nenhuma delas de doença.",
+    "en": "Tell silent, missense, nonsense and frameshift changes apart, without calling any of them a disease."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Notebook",
+   "nome_pt": "Caderno",
+   "ato": 2,
+   "missao": {
+    "pt": "Organizar uma caixa de sequências em FASTA sem perder a origem de nenhuma.",
+    "en": "Organise a box of FASTA sequences without losing where any of them came from."
+   },
+   "sabe": {
+    "pt": "Ler FASTA em Python, contar posições sem escorregar e tratar letra desconhecida e arquivo vazio.",
+    "en": "Read FASTA in Python, count positions without slipping and handle unknown letters and empty files."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Blur",
+   "nome_pt": "Borrão",
+   "ato": 2,
+   "missao": {
+    "pt": "Decidir se uma mudança existe no bicho ou só na máquina que leu o DNA dele.",
+    "en": "Decide whether a change is in the animal or only in the machine that read its DNA."
+   },
+   "sabe": {
+    "pt": "Usar qualidade, quantidade e distribuição das leituras antes de acreditar numa variante.",
+    "en": "Use read quality, count and distribution before believing a variant."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Side by Side",
+   "nome_pt": "Lado a lado",
+   "ato": 2,
+   "missao": {
+    "pt": "Alinhar o mesmo gene do ornitorrinco e da equidna, primeiro à mão e depois com programação dinâmica.",
+    "en": "Align the same gene from the platypus and the echidna, first by hand and then with dynamic programming."
+   },
+   "sabe": {
+    "pt": "Explicar como os pontos por acerto, troca e buraco mudam o alinhamento, e quando usar o global ou o local.",
+    "en": "Explain how match, mismatch and gap scores change the alignment, and when to use global or local."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Archive",
+   "nome_pt": "Arquivo",
+   "ato": 3,
+   "missao": {
+    "pt": "Descobrir de quem é uma sequência sem nome, com busca no estilo do BLAST.",
+    "en": "Find out who an unnamed sequence belongs to, with a BLAST-style search."
+   },
+   "sabe": {
+    "pt": "Ler identidade, cobertura e E-value, e separar o melhor resultado do resultado certo.",
+    "en": "Read identity, coverage and E-value, and tell the best hit from the right answer."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Relatives",
+   "nome_pt": "Parentes",
+   "ato": 3,
+   "missao": {
+    "pt": "Colocar o ornitorrinco na árvore dos mamíferos com DNA de dez espécies.",
+    "en": "Place the platypus on the mammal tree with DNA from ten species."
+   },
+   "sabe": {
+    "pt": "Ler parentesco pelo ancestral comum, e não pela ordem dos nomes, e dizer quanto confiar em cada galho.",
+    "en": "Read kinship from the common ancestor, not from the order of names, and say how much to trust each branch."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Activity",
+   "nome_pt": "Atividade",
+   "ato": 3,
+   "missao": {
+    "pt": "Descobrir quais genes do bico mudam quando a água esfria, sem cair em coincidência.",
+    "en": "Find out which bill genes change when the water gets cold, without falling for coincidence."
+   },
+   "sabe": {
+    "pt": "Normalizar contagens, pedir réplicas e corrigir quando se fazem milhares de testes.",
+    "en": "Normalise counts, ask for replicates and correct when running thousands of tests."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Meaning",
+   "nome_pt": "Sentido",
+   "ato": 4,
+   "missao": {
+    "pt": "Rever uma etiqueta que diz “causa doença” e escrever só o que a evidência sustenta.",
+    "en": "Review a label that says “causes disease” and write only what the evidence supports."
+   },
+   "sabe": {
+    "pt": "Juntar frequência, posição e tipo de evidência, e deixar “significado incerto” quando ela não basta.",
+    "en": "Weigh frequency, position and type of evidence, and leave “uncertain significance” when it isn't enough."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Consent",
+   "nome_pt": "Consentimento",
+   "ato": 4,
+   "missao": {
+    "pt": "Decidir o que o museu pode publicar sobre as pessoas que doaram uma amostra.",
+    "en": "Decide what the museum may publish about the people who donated a sample."
+   },
+   "sabe": {
+    "pt": "Conferir para que a pessoa disse sim, medir o risco de reconhecê-la numa planilha e cuidar do direito de sair.",
+    "en": "Check what each person agreed to, measure the risk of recognising them in a sheet and honour the right to leave."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Exhibit",
+   "nome_pt": "Exposição",
+   "ato": 4,
+   "missao": {
+    "pt": "Montar a exposição de um caso completo, que outra pessoa consiga refazer.",
+    "en": "Set up the exhibit of a complete case that someone else can redo."
+   },
+   "sabe": {
+    "pt": "Entregar dados, código, qualidade, conclusão e limites num pacote que se refaz do zero.",
+    "en": "Deliver data, code, quality, conclusion and limits in a package that can be rebuilt from scratch."
+   }
+  }
+ ]
+}
