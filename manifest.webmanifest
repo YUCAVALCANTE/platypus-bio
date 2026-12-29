@@ -1,0 +1,29 @@
+{
+  "name": "Platypus.bio · Code Fauna",
+  "short_name": "Platypus.bio",
+  "description": "Bioinformática e DNA do zero, num jogo gratuito.",
+  "lang": "pt-BR",
+  "start_url": "/platypus-bio/",
+  "scope": "/platypus-bio/",
+  "display": "standalone",
+  "background_color": "#efecf4",
+  "theme_color": "#efecf4",
+  "icons": [
+    {
+      "src": "img/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
