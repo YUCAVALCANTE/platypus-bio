@@ -216,3 +216,9 @@ select { appearance: none; -webkit-appearance: none; } .oficina select { backgro
 .sem-movimento .oi { display: none; }
 .foco.acena .no-palco { animation: acena 1.2s ease-in-out 2; transform-origin: 50% 100%; }
 @keyframes acena { 0%, 100% { rotate: none; } 30% { rotate: -5deg; } 70% { rotate: 4deg; } }
+
+/* o Platypus vai de um mundo para o outro no mapa; clicar no bicho faz ele falar */
+.platypus-vivo { cursor: pointer; }
+.trecho-mapa { position: relative; } .trecho-mapa:has(> .marco-anda) { z-index: 3; }
+.marco-anda { position: absolute; z-index: 3; left: -7%; bottom: 12%; width: 42%; pointer-events: none; } .marco-anda img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 3px #0006); }
+@media (max-width: 720px) { .marco-anda { left: auto; right: -2%; bottom: -5%; width: 27%; } }
