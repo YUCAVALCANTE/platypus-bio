@@ -15,7 +15,7 @@ Jogo gratuito e bilíngue (PT/EN) para aprender **bioinformática e DNA** do zer
 - **Bancada**: preveja, escolha a configuração, rode e leia o caderno. As contas são feitas na hora, no navegador.
 - **Python** rodando no navegador (Pyodide). NumPy e Biopython baixam sozinhos quando o código os importa.
 - **Oficina livre**: traduzir nos seis quadros, alinhar duas espécies e comparar as 21 do acervo, com arquivos para levar.
-- Certificado, revisão espaçada, "Já sei um pouco" e conta opcional.
+- Certificado, revisão espaçada, "Já sei um pouco" e conta.
 
 As sequências são mitocôndrias de 21 espécies, do NCBI RefSeq, com o número de acesso em `conteudo/sequencias.json`. O museu, as pessoas e **todas as variantes humanas** são inventados. O jogo não dá diagnóstico, não interpreta exames e não recebe DNA de ninguém.
 
