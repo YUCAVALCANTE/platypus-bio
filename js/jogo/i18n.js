@@ -61,7 +61,7 @@ const T = {
     rodape: 'Platypus.bio faz parte da Code Fauna. Gratuito e de código aberto. Os personagens e as variantes humanas são inventados; as sequências dos animais são de verdade, do NCBI. O jogo não interpreta exames.', privacidade: 'Privacidade', termosUso: 'Termos de uso', ementa: 'Ementa', codigo: 'Código no GitHub',
     erroCarregar: 'O jogo não terminou de baixar. Pode ter sido a internet.', semArmazenamento: 'Este navegador não deixa guardar o progresso. Dá para jogar, mas ele some ao fechar.',
     oficina: 'Oficina livre', oficinaTx: 'Traduza, compare e baixe', fontes: 'Fontes e limites', ornitorrinco: 'O ornitorrinco de verdade', quemPlatypus: 'Platypus', quemEquidna: 'Doutora Equidna', quemTato: 'Tato', quemLontra: 'Dona Lontra',
-    nivelNome1: 'Ovo', nivelNome2: 'Primeira letra', nivelNome3: 'Leitura limpa', nivelNome4: 'Olho na lente', nivelNome5: 'Achador de parentes', nivelNome6: 'Curadoria', nivelNome7: 'Guarda do armário',
+    nivelNome1: 'Ovo', nivelNome2: 'Primeira letra', nivelNome3: 'Leitura limpa', nivelNome4: 'Olho na lente', nivelNome5: 'Achador de parentes', nivelNome6: 'Curadoria', nivelNome7: 'Guarda do armário', nivelNome8: 'Leitor de genomas', nivelNome9: 'Olhar de museu', nivelNome10: 'Lenda do rio',
   },
   en: {
     tentarDeNovo: 'Try again',
@@ -91,7 +91,7 @@ const T = {
     rodape: 'Platypus.bio is part of Code Fauna. Free and open source. The characters and the human variants are made up; the animal sequences are real, from NCBI. The game doesn\'t interpret tests.', privacidade: 'Privacy', termosUso: 'Terms of use', ementa: 'Syllabus', codigo: 'Code on GitHub',
     erroCarregar: 'The game didn\'t finish downloading. It may have been the connection.', semArmazenamento: 'This browser won\'t let us save progress. You can play, but it is lost when you close it.',
     oficina: 'Open workshop', oficinaTx: 'Translate, compare and download', fontes: 'Sources and limits', ornitorrinco: 'The real platypus', quemPlatypus: 'Platypus', quemEquidna: 'Doctor Echidna', quemTato: 'Tato', quemLontra: 'Dona Lontra',
-    nivelNome1: 'Egg', nivelNome2: 'First letter', nivelNome3: 'Clean read', nivelNome4: 'Eye on the lens', nivelNome5: 'Relative finder', nivelNome6: 'Curator', nivelNome7: 'Keeper of the cabinet',
+    nivelNome1: 'Egg', nivelNome2: 'First letter', nivelNome3: 'Clean read', nivelNome4: 'Eye on the lens', nivelNome5: 'Relative finder', nivelNome6: 'Curator', nivelNome7: 'Keeper of the cabinet', nivelNome8: 'Genome reader', nivelNome9: 'Museum eye', nivelNome10: 'River legend',
   },
 };
 
