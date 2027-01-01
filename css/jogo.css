@@ -222,3 +222,11 @@ select { appearance: none; -webkit-appearance: none; } .oficina select { backgro
 .trecho-mapa { position: relative; } .trecho-mapa:has(> .marco-anda) { z-index: 3; }
 .marco-anda { position: absolute; z-index: 3; left: -7%; bottom: 12%; width: 42%; pointer-events: none; } .marco-anda img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 3px #0006); }
 @media (max-width: 720px) { .marco-anda { left: auto; right: -2%; bottom: -5%; width: 27%; } }
+
+/* conquista nova: o corte de tecido entra em foco na lente, girando até o ponto certo; uma vez só */
+.novas li > :first-child { animation: lente-foca 1s ease-out 0.35s both; }
+.novas li:nth-child(2) > :first-child { animation-delay: 0.8s; }
+.novas li:nth-child(3) > :first-child { animation-delay: 1.25s; }
+@keyframes lente-foca { 0% { opacity: 0; transform: scale(1.9) rotate(70deg); } 55% { opacity: 1; transform: scale(.9) rotate(-9deg); } 78% { transform: scale(1.04) rotate(4deg); } 100% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .novas li > :first-child { animation: none; } }
+.sem-movimento .novas li > :first-child { animation: none; }
